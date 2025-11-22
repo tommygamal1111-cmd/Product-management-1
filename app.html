@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>Product management</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div class="crud">
+  <div class="head">
+    <h1>Product management</h1>
+  </div>
+  <div class="inputs">
+    <input id="title" placeholder="title">
+    <div class="price">
+      <input onkeyup="gettotal()" type="number" id="price" placeholder="price">
+      <input type="number" onkeyup="gettotal()"  id="taxes" placeholder="taxes">
+      <input type="number" onkeyup="gettotal()"  id="ads" placeholder="ads">
+      <input type="number" id="discount" onkeyup="gettotal()"  placeholder="discount">
+      <small id="total"></small>
+    </div>
+    <input type="number" id="count" placeholder="count">
+    <input type="text" id="category" placeholder="category">
+    <button id="submit">create</button>
+  </div>
+  <div class="output">
+    <div class="search">
+      <input placeholder="search" id="search" onkeyup="searchData(this.value)">
+      <div class="btnSearch">
+        <!--كدا لو ضغط على زر هيديني id ولازم ارزح اكتب في js في قوسن function id-->
+        <button id="searchtitle" onclick="getsearchMood(this.id)">search by title</button>
+        <button id="searchcategory" onclick="getsearchMood(this.id)">search by category</button>
+      </div>
+    </div>
+    <div id="deleteAll"></div>
+    <table>
+      <tr>
+        <th>id</th>
+        <th>title</th>
+        <th>prices</th>
+        <th>taxes</th>
+        <th>ads</th>
+        <th>discount</th>
+        <th>total</th>
+        <th>category</th>
+        <th>update</th>
+        <th>delete</th>
+      </tr>
+      <tbody  id="tbody">
+        
+      </tbody>
+    </table>
+  </div>
+</div>
+<script src="script.js"></script>
+  </body>
+</html>
